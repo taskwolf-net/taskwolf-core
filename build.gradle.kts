@@ -5,8 +5,8 @@ import java.util.zip.GZIPInputStream
 plugins {
   id("java")
   id("maven-publish")
-  id("org.springframework.boot") version "4.1.2"
-  id("io.freefair.lombok") version "9.8.2"
+  id("org.springframework.boot") version "4.2.0"
+  id("io.freefair.lombok") version "9.8.3"
 }
 
 group = "net.taskwolf"
@@ -31,7 +31,7 @@ dependencies {
 
   implementation("com.google.inject:guice:7.0.0")
 
-  implementation("com.google.guava:guava:33.7.2-jre")
+  implementation("com.google.guava:guava:33.8.0-jre")
 
   implementation("org.projectlombok:lombok:1.18.48")
   annotationProcessor("org.projectlombok:lombok:1.18.48")
@@ -43,9 +43,9 @@ dependencies {
   implementation("org.json:json:20260814")
   implementation("commons-io:commons-io:2.22.0")
 
-  implementation("io.netty:netty-all:4.2.19.Final")
+  implementation("io.netty:netty-all:4.2.21.Final")
 
-  implementation("org.springframework.boot:spring-boot-starter-web:4.1.2")
+  implementation("org.springframework.boot:spring-boot-starter-web:4.2.0")
 
   implementation("de.mkammerer:argon2-jvm:2.12")
 
@@ -57,11 +57,11 @@ dependencies {
 
   implementation("dev.samstevens.totp:totp:1.7.1")
 
-  implementation("com.maxmind.geoip2:geoip2:5.2.0") {
+  implementation("com.maxmind.geoip2:geoip2:5.3.0") {
     exclude(group = "commons-logging", module = "commons-logging")
   }
 
-  implementation("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261011.1")
+  implementation("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261110.1")
 }
 
 tasks.test {
