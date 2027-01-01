@@ -5,7 +5,7 @@ import java.util.zip.GZIPInputStream
 plugins {
   id("java")
   id("maven-publish")
-  id("org.springframework.boot") version "4.2.0"
+  id("org.springframework.boot") version "4.2.1"
   id("io.freefair.lombok") version "9.8.3"
 }
 
@@ -40,12 +40,12 @@ dependencies {
 
   implementation("com.datastax.oss:java-driver-core:4.17.0")
 
-  implementation("org.json:json:20260814")
+  implementation("org.json:json:20261213")
   implementation("commons-io:commons-io:2.22.0")
 
-  implementation("io.netty:netty-all:4.2.21.Final")
+  implementation("io.netty:netty-all:4.2.22.Final")
 
-  implementation("org.springframework.boot:spring-boot-starter-web:4.2.0")
+  implementation("org.springframework.boot:spring-boot-starter-web:4.2.1")
 
   implementation("de.mkammerer:argon2-jvm:2.12")
 
@@ -61,7 +61,7 @@ dependencies {
     exclude(group = "commons-logging", module = "commons-logging")
   }
 
-  implementation("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261110.1")
+  implementation("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261228.1")
 }
 
 tasks.test {
